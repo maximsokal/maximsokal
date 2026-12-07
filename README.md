@@ -80,11 +80,11 @@ The public entry point is the website, and support/subscription is available thr
 
 ## Open-source impact
 
-| Metric | Verified on 2026-11-30 |
+| Metric | Verified on 2026-12-07 |
 | --- | ---: |
-| Stars across public repositories | **49** |
-| GitHub Release asset downloads | **357** |
-| Public repositories | **21** |
+| Stars across public repositories | **50** |
+| GitHub Release asset downloads | **361** |
+| Public repositories | **22** |
 
 These totals are a dated snapshot. The individual project badges above show live GitHub stars and release-asset downloads. Download counts exclude `git clone`, installations, and downloads outside GitHub Releases.
 
